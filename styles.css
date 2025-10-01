@@ -1,0 +1,47 @@
+body {
+    background-color: rgb(71, 10, 128);
+    color: rgb(203, 204, 117);
+    font-family: fantasy;
+}
+a{
+    color: black;
+}
+
+main{
+    max-width: 600;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h1{
+    font-size: 55px;
+    font-weight: 600;
+    line-height: 120%;
+    letter-spacing: -1px;
+}
+h2{
+    background-color: rgb(197, 153, 207);
+    color: black;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.intro{
+    color: black;
+}
+
+a {
+    color:rgb(115, 84, 0);
+    text-decoration: none;
+    background-color: bisque;
+    border-radius: 5px;
+    padding: .3px 4px;
+    font-style: normal;
+    transition: all .2s;
+
+}
+
+a:hover {
+    color: black;
+    background-color: blanchedalmond;
+}
